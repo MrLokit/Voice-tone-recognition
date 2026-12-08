@@ -1,0 +1,12 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+transformers>=4.46
+torch>=2.2
+librosa>=0.10
+soundfile>=0.12
+python-multipart>=0.0.9
+python-dotenv>=1.0
+pydub>=0.25
+piper-tts>=1.9
+faster-whisper>=1.2
+ollama>=0.6
